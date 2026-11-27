@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Mohamed Elkatry 👋
 
-<!--
-**MohamedElkatry/MohamedElkatry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer building web apps with **React**, **TypeScript** and **Tailwind CSS**.
+Computer Science student at Delta University for Science and Technology, graduating 2026.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **BranchEye** — a branch performance dashboard in React + Tailwind: overview, performance, financials, forecast, alerts and reports.
+- **FreshCart** — an e-commerce storefront in React, backed by a .NET 8 Web API.
+
+## Stack
+
+React.js · Next.js · TypeScript · JavaScript · Redux Toolkit · React Query · Tailwind CSS · HTML5 · CSS3 · Git
+
+## Get in touch
+
+- LinkedIn: [mohamed-elkatry](https://www.linkedin.com/in/mohamed-elkatry-4359ba350)
+- Email: mohamedelkatry86@gmail.com
