@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./banner.svg" alt="Mohamed Elkatry - Front-End Developer" width="100%" />
+</div>
+
+<div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohamed+Elkatry+%F0%9F%91%8B;Front-end+Developer;React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;CS+Student+%40+Delta+University+%2726)](https://github.com/MohamedElkatry)
 
