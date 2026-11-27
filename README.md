@@ -1,4 +1,8 @@
-# Hi, I'm Mohamed Elkatry 👋
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohamed+Elkatry+%F0%9F%91%8B;Front-end+Developer;React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;CS+Student+%40+Delta+University+%2726)](https://github.com/MohamedElkatry)
+
+</div>
 
 Front-end developer building web apps with **React**, **TypeScript** and **Tailwind CSS**.
 Computer Science student at Delta University for Science and Technology, graduating 2026.
@@ -10,9 +14,26 @@ Computer Science student at Delta University for Science and Technology, graduat
 
 ## Stack
 
-React.js · Next.js · TypeScript · JavaScript · Redux Toolkit · React Query · Tailwind CSS · HTML5 · CSS3 · Git
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,bootstrap,jquery,git,github&perline=6" alt="Stack icons" />
+</p>
+
+## GitHub stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamedElkatry&show_icons=true&theme=github_dark&hide_border=true" alt="Mohamed's GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=MohamedElkatry&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedElkatry&theme=github-compact&hide_border=true&area=true" width="95%" alt="Contribution activity graph" />
+</div>
 
 ## Get in touch
 
 - LinkedIn: [mohamed-elkatry](https://www.linkedin.com/in/mohamed-elkatry-4359ba350)
 - Email: mohamedelkatry86@gmail.com
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MohamedElkatry&label=Profile%20views&color=2f81f7&style=flat" alt="Profile views" />
+</p>
