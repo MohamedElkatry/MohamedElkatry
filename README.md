@@ -26,7 +26,7 @@ Computer Science student at Delta University for Science and Technology, graduat
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedElkatry&theme=github-compact&hide_border=true&area=true" width="95%" alt="Contribution activity graph" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedElkatry&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" />
 </div>
 
 ## Get in touch
