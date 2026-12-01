@@ -11,11 +11,6 @@
 Front-end developer building web apps with **React**, **TypeScript** and **Tailwind CSS**.
 Computer Science student at Delta University for Science and Technology, graduating 2026.
 
-## What I'm working on
-
-- **BranchEye** — a branch performance dashboard in React + Tailwind: overview, performance, financials, forecast, alerts and reports.
-- **FreshCart** — an e-commerce storefront in React, backed by a .NET 8 Web API.
-
 ## Stack
 
 <p align="center">
